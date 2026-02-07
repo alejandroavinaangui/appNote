@@ -48,7 +48,7 @@ struct ContentView: View {
             .padding()
             .background(Color.blue)
             .foregroundColor(.white)
-            .cornerRadius(14)
+            .cornerRadius(12)
             .font(.system(size:30,weight:.bold))
             
             ForEach(notes.indices,id:\.self){ index in
